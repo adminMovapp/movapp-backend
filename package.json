@@ -9,7 +9,8 @@
    "scripts": {
       "dev": "nodemon server.js",
       "start": "node server.js",
-      "init-web-tables": "node models/tablesWeb.js"
+      "init-web-tables": "node models/tablesWeb.js",
+      "init-banner-tables": "node models/tablesBanner.js"
    },
    "keywords": [],
    "author": "IFV",
