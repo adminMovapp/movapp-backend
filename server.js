@@ -11,6 +11,7 @@ import paymentsStripeWebRouter from "./routes/paymentsStripeWeb.js";
 import ordersRouter from "./routes/orders.js";
 import notificationsRouter from "./routes/notifications.js";
 import videosRouter from "./routes/videos.js";
+import bannerRouter from "./routes/banner.js";
 
 process.env.TZ = "America/Mexico_City";
 const app = express();
@@ -72,6 +73,7 @@ app.use("/payments/web/stripe", paymentsStripeWebRouter);
 app.use("/orders", ordersRouter);
 app.use("/notifications", notificationsRouter);
 app.use("/videos", videosRouter);
+app.use("/banner", bannerRouter);
 
 //initTables();
 
